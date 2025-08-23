@@ -1,0 +1,7 @@
+kind: wasmer.io/App.v0
+name: Q-A-M
+owner: captone19
+package: '.'
+scaling:
+  mode: single_concurrency
+app_id: da_R4qIGtmUY489
